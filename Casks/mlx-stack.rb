@@ -1,6 +1,6 @@
 cask "mlx-stack" do
-  version "0.1.5"
-  sha256 "7a0f3cab2d89486a1850f3e9c4872c3dcc5e352164bd0f32f46dccc77509e114"
+  version "0.1.6"
+  sha256 "d028112397c34d5e0d22d198198c18aa1089837e5bcd20dbf424cc2480931d7e"
 
   url "https://raw.githubusercontent.com/mukhanov/mlx-stack/v#{version}/releases/MLXStack-v#{version}.zip"
   name "MLX Stack"
